@@ -18,8 +18,8 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-11-27T23:47:56.057Z";
-export const catalogCheckedAt = "2026-11-27";
+export const catalogUpdatedAt = "2026-11-29T09:03:58.861Z";
+export const catalogCheckedAt = "2026-11-29";
 
 export const products: Product[] = [
 	{
@@ -1159,7 +1159,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2016/08/immune-modulator-drbiomaster-90-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/imun-modulator-90-caps/",
 		"shortDescription": "ИМЮН МОДУЛАТОР представлява смес от 6 лекарствени гъби и е отлично средство за подобряване функциите на имунната система.",
-		"priceLabel": "56.20 € (109.92 лв.) 44.96 €"
+		"priceLabel": "56.20 € (109.92 лв.)"
 	},
 	{
 		"id": "1732",
@@ -1301,9 +1301,9 @@ export const products: Product[] = [
 		"id": "4155",
 		"name": "МЕШИМА лекарствена гъба, Dr. Biomaster, 60 капс. / 270 mg",
 		"category": "Лекарствени гъби",
-		"price": 44.77,
+		"price": 63.96,
 		"regularPrice": 63.96,
-		"onSale": true,
+		"onSale": false,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1312,7 +1312,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2022/03/meshima-dr-biomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/meshima-extract-dr-biomaster/",
 		"shortDescription": "60 капсули по 270 mg Екстракт от плодното тяло на гъба Мешима (Phellinus linteus)",
-		"priceLabel": "22.89 € &ndash; 104.64 € Price range: 22.89€ through 104.64€ (44.77 – 204.66 лв.)"
+		"priceLabel": "32.70 € &ndash; 104.64 € Price range: 32.70€ through 104.64€ (63.96 – 204.66 лв.)"
 	},
 	{
 		"id": "1735",
@@ -1648,15 +1648,15 @@ export const products: Product[] = [
 			"pay": 2
 		},
 		"promotionEvidence": [
-			"<!– Промоционално изображение: Промоция на Cannabimax Gold - плати 2 вземи 3 (https://drbiomaster.com/wp-content/uploads/2023/08/cannabimax-gold-buy-2-get-3-new.png) –>"
+			"Промоционално изображение: Промоция на Cannabimax Gold - плати 2 вземи 3 (https://drbiomaster.com/wp-content/uploads/2023/08/cannabimax-gold-buy-2-get-3-new.png)"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2023/08/cannabimax-gold-drbiomaster-product.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2023/08/cannabimax-gold-drbiomaster-product.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cbd-maslo-cannabimax-gold/",
-		"shortDescription": "Куркумин и конопено масло в двойна капсула <!– –>",
-		"priceLabel": "33.20 € (64.93 лв.) 26.56 €"
+		"shortDescription": "Куркумин и конопено масло в двойна капсула",
+		"priceLabel": "33.20 € (64.93 лв.)"
 	},
 	{
 		"id": "3252",
