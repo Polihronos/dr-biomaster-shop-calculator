@@ -18,8 +18,8 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-11-29T09:03:58.861Z";
-export const catalogCheckedAt = "2026-12-03";
+export const catalogUpdatedAt = "2026-12-04T10:28:41.056Z";
+export const catalogCheckedAt = "2026-12-04";
 
 export const products: Product[] = [
 	{
@@ -1464,8 +1464,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-antistres.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-antistres.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-antistres-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-antistres-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-antistres/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 3.89€ (7.61 лв.)",
 		"priceLabel": "38.90 € (76.08 лв.) Original price was: 38.90€ (76.08 лв.). 35.01 € (68.47 лв.) Текущата цена е: 35.01€ (68.47 лв.)."
@@ -1484,8 +1484,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-zdravi-kletki.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-zdravi-kletki.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-zdravi-kletki-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-zdravi-kletki-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-zdravi-kletki/",
 		"shortDescription": "Специална формула за подкрепа при по-тежки хронични и онкологични състояния ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 11.61€ (22.71 лв.)",
 		"priceLabel": "116.10 € (227.07 лв.) Original price was: 116.10€ (227.07 лв.). 104.49 € (204.36 лв.) Текущата цена е: 104.49€ (204.36 лв.)."
@@ -1509,8 +1509,8 @@ export const products: Product[] = [
 			"за подарък на Ваши близки с малко дете – подарък, който показва истинска грижа."
 		],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2026/11/specialen-paket-za-imunitet-roditel-i-dete.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2026/11/specialen-paket-za-imunitet-roditel-i-dete.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2026/11/specialen-paket-za-imunitet-roditel-i-dete-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2026/11/specialen-paket-za-imunitet-roditel-i-dete-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-imunitet-roditel-i-dete/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 3.69€ (7.22 лв.) Една поръчка – грижа за имунитета на детето и родителя: За детето (от 2 г.): сироп „ИмуноМастър Кидс“ с бета глюкан Wellmune® и постбиотик – за детския имунитет. За родителя: „Имюнити 365“ – пет лечебни гъби в капсула, с качество, проверено от AGROLAB, Германия.",
 		"priceLabel": "36.93 € (72.23 лв.) Original price was: 36.93€ (72.23 лв.). 33.24 € (65.01 лв.) Текущата цена е: 33.24€ (65.01 лв.)."
@@ -1529,8 +1529,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-imunitet.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-imunitet.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-imunitet-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-imunitet-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-imunitet/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 4.92 € (9.63 лв.)",
 		"priceLabel": "49.20 € (96.23 лв.) Original price was: 49.20€ (96.23 лв.). 44.28 € (86.60 лв.) Текущата цена е: 44.28€ (86.60 лв.)."
@@ -1549,8 +1549,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-metabolism-i-ir.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-metabolism-i-ir.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-metabolism-i-ir-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-metabolism-i-ir-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-metabolism-i-ir/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 5.41€ (10.58 лв.)",
 		"priceLabel": "54.10 € (105.81 лв.) Original price was: 54.10€ (105.81 лв.). 48.69 € (95.23 лв.) Текущата цена е: 48.69€ (95.23 лв.)."
@@ -1569,8 +1569,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-stavi.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-stavi.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-stavi-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-stavi-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-stavi/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 5.87€ (11.48 лв.)",
 		"priceLabel": "58.70 € (114.81 лв.) Original price was: 58.70€ (114.81 лв.). 52.83 € (103.33 лв.) Текущата цена е: 52.83€ (103.33 лв.)."
@@ -1589,8 +1589,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-surdechno-sudova-sistema.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-surdechno-sudova-sistema.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-surdechno-sudova-sistema-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-surdechno-sudova-sistema-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-surdechno-sudova-sistema/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 5.21€ (10.19 лв.)",
 		"priceLabel": "52.10 € (101.90 лв.) Original price was: 52.10€ (101.90 лв.). 46.89 € (91.71 лв.) Текущата цена е: 46.89€ (91.71 лв.)."
@@ -1609,8 +1609,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hormonalen-balans.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hormonalen-balans.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hormonalen-balans-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hormonalen-balans-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-hormonalen-balans/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 6.54€ (12.79 лв.)",
 		"priceLabel": "65.40 € (127.91 лв.) Original price was: 65.40€ (127.91 лв.). 58.86 € (115.12 лв.) Текущата цена е: 58.86€ (115.12 лв.)."
@@ -1629,8 +1629,8 @@ export const products: Product[] = [
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hranismilatelna-sistema.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hranismilatelna-sistema.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hranismilatelna-sistema-christmas-600x600.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hranismilatelna-sistema-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-hranismilatelna-sistema/",
 		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 6.44€ (12.60 лв.)",
 		"priceLabel": "64.40 € (125.96 лв.) Original price was: 64.40€ (125.96 лв.). 57.96 € (113.36 лв.) Текущата цена е: 57.96€ (113.36 лв.)."
