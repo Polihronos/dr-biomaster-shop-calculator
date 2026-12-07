@@ -18,7 +18,7 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-12-04T10:28:41.056Z";
+export const catalogUpdatedAt = "2026-12-07T22:04:56.809Z";
 export const catalogCheckedAt = "2026-12-07";
 
 export const products: Product[] = [
@@ -1454,41 +1454,41 @@ export const products: Product[] = [
 		"id": "24892",
 		"name": "ПАКЕТ „АНТИСТРЕС“",
 		"category": "Специални пакети",
-		"price": 68.47,
+		"price": 60.87,
 		"regularPrice": 76.08,
 		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [
-			"ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА",
-			"ПАКЕТ „АНТИСТРЕС“ – Антистрес билкова формула + CBD 5% Cannabimax Soft – ОТСТЪПКА от общата цена на продуктите – 10%"
+			"ВЗЕМЕТЕ СЕГА С 20% ОТСТЪПКА",
+			"ПАКЕТ „АНТИСТРЕС“ – Антистрес билкова формула + CBD 5% Cannabimax Soft – ОТСТЪПКА от общата цена на продуктите – 20%"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-antistres-christmas-600x600.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-antistres-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-antistres/",
-		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 3.89€ (7.61 лв.)",
-		"priceLabel": "38.90 € (76.08 лв.) Original price was: 38.90€ (76.08 лв.). 35.01 € (68.47 лв.) Текущата цена е: 35.01€ (68.47 лв.)."
+		"shortDescription": "ВЗЕМЕТЕ СЕГА С 20% ОТСТЪПКА СПЕСТЯВАТЕ 7.78€ (15.22 лв.)",
+		"priceLabel": "38.90 € (76.08 лв.) Original price was: 38.90€ (76.08 лв.). 31.12 € (60.87 лв.) Текущата цена е: 31.12€ (60.87 лв.)."
 	},
 	{
 		"id": "24886",
 		"name": "ПАКЕТ „ЗДРАВИ КЛЕТКИ“",
 		"category": "Специални пакети",
-		"price": 204.36,
+		"price": 193.02,
 		"regularPrice": 227.07,
 		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [
-			"ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА",
-			"ПАКЕТ „ЗДРАВИ КЛЕТКИ“ – Имюн Модулатор + Куркумин X40 + Амигдалин – ОТСТЪПКА от общата цена на продуктите – 10%"
+			"ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА",
+			"ПАКЕТ „ЗДРАВИ КЛЕТКИ“ – Имюн Модулатор + Куркумин X40 + Амигдалин – ОТСТЪПКА от общата цена на продуктите – 15%"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-zdravi-kletki-christmas-600x600.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-zdravi-kletki-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-zdravi-kletki/",
-		"shortDescription": "Специална формула за подкрепа при по-тежки хронични и онкологични състояния ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 11.61€ (22.71 лв.)",
-		"priceLabel": "116.10 € (227.07 лв.) Original price was: 116.10€ (227.07 лв.). 104.49 € (204.36 лв.) Текущата цена е: 104.49€ (204.36 лв.)."
+		"shortDescription": "Специална формула за подкрепа при по-тежки хронични и онкологични състояния ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА СПЕСТЯВАТЕ 17.41€ (34.05 лв.)",
+		"priceLabel": "116.10 € (227.07 лв.) Original price was: 116.10€ (227.07 лв.). 98.69 € (193.02 лв.) Текущата цена е: 98.69€ (193.02 лв.)."
 	},
 	{
 		"id": "32839",
@@ -1519,21 +1519,21 @@ export const products: Product[] = [
 		"id": "24747",
 		"name": "ПАКЕТ „ИМУНИТЕТ“",
 		"category": "Специални пакети",
-		"price": 86.6,
+		"price": 81.79,
 		"regularPrice": 96.23,
 		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [
-			"ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА",
-			"ПАКЕТ „ИМУНИТЕТ“ — Имюнити 365 + Куркумин x 40; ОТСТЪПКА от общата цена на продуктите: – 10%"
+			"ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА",
+			"ПАКЕТ „ИМУНИТЕТ“ — Имюнити 365 + Куркумин x 40; ОТСТЪПКА от общата цена на продуктите: – 15%"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-imunitet-christmas-600x600.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-imunitet-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-imunitet/",
-		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 4.92 € (9.63 лв.)",
-		"priceLabel": "49.20 € (96.23 лв.) Original price was: 49.20€ (96.23 лв.). 44.28 € (86.60 лв.) Текущата цена е: 44.28€ (86.60 лв.)."
+		"shortDescription": "ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА СПЕСТЯВАТЕ 7.38 € (14.43 лв.)",
+		"priceLabel": "49.20 € (96.23 лв.) Original price was: 49.20€ (96.23 лв.). 41.82 € (81.79 лв.) Текущата цена е: 41.82€ (81.79 лв.)."
 	},
 	{
 		"id": "24723",
@@ -1559,61 +1559,61 @@ export const products: Product[] = [
 		"id": "24728",
 		"name": "ПАКЕТ „СТАВИ“",
 		"category": "Специални пакети",
-		"price": 103.33,
+		"price": 91.85,
 		"regularPrice": 114.81,
 		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [
-			"ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА",
-			"ПАКЕТ „СТАВИ“ – Cannabimax Gold + Пау Д’Арко; ОТСТЪПКА от общата цена на продуктите: – 10%"
+			"ВЗЕМЕТЕ СЕГА С 20% ОТСТЪПКА",
+			"ПАКЕТ „СТАВИ“ – Cannabimax Gold + Пау Д’Арко; ОТСТЪПКА от общата цена на продуктите: – 20%"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-stavi-christmas-600x600.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-stavi-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-stavi/",
-		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 5.87€ (11.48 лв.)",
-		"priceLabel": "58.70 € (114.81 лв.) Original price was: 58.70€ (114.81 лв.). 52.83 € (103.33 лв.) Текущата цена е: 52.83€ (103.33 лв.)."
+		"shortDescription": "ВЗЕМЕТЕ СЕГА С 20% ОТСТЪПКА СПЕСТЯВАТЕ 11.74€ (22.96 лв.)",
+		"priceLabel": "58.70 € (114.81 лв.) Original price was: 58.70€ (114.81 лв.). 46.96 € (91.85 лв.) Текущата цена е: 46.96€ (91.85 лв.)."
 	},
 	{
 		"id": "24897",
 		"name": "ПАКЕТ „СЪРДЕЧНО-СЪДОВА СИСТЕМА“",
 		"category": "Специални пакети",
-		"price": 91.71,
+		"price": 86.62,
 		"regularPrice": 101.9,
 		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [
-			"ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА",
-			"ПАКЕТ „СЪРДЕЧНО-СЪДОВА СИСТЕМА“ – Суперформула за сърце и кръвоносни съдове + Рейши 30% екстракт от плодно тяло; ОТСТЪПКА от общата цена на продуктите – 10%"
+			"ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА",
+			"ПАКЕТ „СЪРДЕЧНО-СЪДОВА СИСТЕМА“ – Суперформула за сърце и кръвоносни съдове + Рейши 30% екстракт от плодно тяло; ОТСТЪПКА от общата цена на продуктите – 15%"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-surdechno-sudova-sistema-christmas-600x600.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-surdechno-sudova-sistema-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-surdechno-sudova-sistema/",
-		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 5.21€ (10.19 лв.)",
-		"priceLabel": "52.10 € (101.90 лв.) Original price was: 52.10€ (101.90 лв.). 46.89 € (91.71 лв.) Текущата цена е: 46.89€ (91.71 лв.)."
+		"shortDescription": "ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА СПЕСТЯВАТЕ 7.81€ (15.28 лв.)",
+		"priceLabel": "52.10 € (101.90 лв.) Original price was: 52.10€ (101.90 лв.). 44.29 € (86.62 лв.) Текущата цена е: 44.29€ (86.62 лв.)."
 	},
 	{
 		"id": "24743",
 		"name": "ПАКЕТ „ХОРМОНАЛЕН БАЛАНС“",
 		"category": "Специални пакети",
-		"price": 115.12,
+		"price": 108.72,
 		"regularPrice": 127.91,
 		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [
-			"ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА",
-			"ПАКЕТ „ХОРМОНАЛЕН БАЛАНС“ — Мешима + Майтаке; ОТСТЪПКА от общата цена на продуктите: – 10%"
+			"ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА",
+			"ПАКЕТ „ХОРМОНАЛЕН БАЛАНС“ — Мешима + Майтаке; ОТСТЪПКА от общата цена на продуктите: – 15%"
 		],
 		"promotionWarnings": [],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hormonalen-balans-christmas-600x600.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2025/12/specialen-paket-hormonalen-balans-christmas.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/paket-hormonalen-balans/",
-		"shortDescription": "ВЗЕМЕТЕ СЕГА С 10% ОТСТЪПКА СПЕСТЯВАТЕ 6.54€ (12.79 лв.)",
-		"priceLabel": "65.40 € (127.91 лв.) Original price was: 65.40€ (127.91 лв.). 58.86 € (115.12 лв.) Текущата цена е: 58.86€ (115.12 лв.)."
+		"shortDescription": "ВЗЕМЕТЕ СЕГА С 15% ОТСТЪПКА СПЕСТЯВАТЕ 9.81€ (17.23 лв.)",
+		"priceLabel": "65.40 € (127.91 лв.) Original price was: 65.40€ (127.91 лв.). 55.59 € (108.72 лв.) Текущата цена е: 55.59€ (108.72 лв.)."
 	},
 	{
 		"id": "24882",
