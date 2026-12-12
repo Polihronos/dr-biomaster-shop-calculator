@@ -18,8 +18,8 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-12-10T12:48:52.539Z";
-export const catalogCheckedAt = "2026-12-10";
+export const catalogUpdatedAt = "2026-12-12T10:00:09.800Z";
+export const catalogCheckedAt = "2026-12-12";
 
 export const products: Product[] = [
 	{
@@ -699,13 +699,17 @@ export const products: Product[] = [
 		"regularPrice": 31.16,
 		"onSale": false,
 		"promotion": null,
-		"promotionEvidence": [],
-		"promotionWarnings": [],
+		"promotionEvidence": [
+			"Запишете своята поръчка за ИмуноМастър Кидс – сироп за деца и ще получите специална отстъпка, щом продукта е наличен:"
+		],
+		"promotionWarnings": [
+			"Запишете своята поръчка за ИмуноМастър Кидс – сироп за деца и ще получите специална отстъпка, щом продукта е наличен:"
+		],
 		"hasOptions": false,
 		"image": "https://drbiomaster.com/wp-content/uploads/2026/08/immunomaster-kids-sirop-drbiomaster.jpg",
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2026/08/immunomaster-kids-sirop-drbiomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/imunomaster-kids-sirop-za-imunitet-za-deca/",
-		"shortDescription": "Първият сироп в България, който комбинира клинично проучен бета глюкан Wellmune ® и постбиотик 37Labtico ® HP с черен бъз, витамин C от ацерола, витамин D3 и цинк. За деца от 2 години. Без захар, изкуствени подсладители и оцветители. Естествен вкус на портокал. 150 ml = 15–30 дни. ПОСЛЕДНИ БРОЙКИ ОТ ПРОДУКТА!",
+		"shortDescription": "Първият сироп в България, който комбинира клинично проучен бета глюкан Wellmune ® и постбиотик 37Labtico ® HP с черен бъз, витамин C от ацерола, витамин D3 и цинк. За деца от 2 години. Без захар, изкуствени подсладители и оцветители. Естествен вкус на портокал. 150 ml = 15–30 дни. ПОСЛЕДНИ БРОЙКИ ОТ ПРОДУКТА! Направете предварителна заявка. ↓",
 		"priceLabel": "15.93 € (31.16 лв.)"
 	},
 	{
