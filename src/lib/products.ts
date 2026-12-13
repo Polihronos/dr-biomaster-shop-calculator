@@ -19,7 +19,7 @@ export type Product = {
 };
 
 export const catalogUpdatedAt = "2026-12-12T10:00:09.800Z";
-export const catalogCheckedAt = "2026-12-12";
+export const catalogCheckedAt = "2026-12-13";
 
 export const products: Product[] = [
 	{
