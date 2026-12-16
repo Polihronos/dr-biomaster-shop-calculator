@@ -18,8 +18,8 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-12-15T22:55:19.113Z";
-export const catalogCheckedAt = "2026-12-15";
+export const catalogUpdatedAt = "2026-12-16T22:24:57.712Z";
+export const catalogCheckedAt = "2026-12-16";
 
 export const products: Product[] = [
 	{
@@ -1443,18 +1443,18 @@ export const products: Product[] = [
 		"id": "2156",
 		"name": "КОРДИЦЕПС лекарствена гъба, Dr. Biomaster, 240 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 204.66,
-		"regularPrice": 204.66,
+		"price": 192.06,
+		"regularPrice": 192.06,
 		"onSale": false,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
 		"hasOptions": false,
-		"image": "https://drbiomaster.com/wp-content/uploads/2020/07/cordyceps-extract-240-caps-drbiomaster-4-packs.jpg",
-		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2020/07/cordyceps-extract-240-caps-drbiomaster-4-packs.jpg",
+		"image": "https://drbiomaster.com/wp-content/uploads/2020/07/cordyceps-240-caps.jpg",
+		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2020/07/cordyceps-240-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cordyceps-extract-dr-biomaster-big/",
 		"shortDescription": "240 капсули по 300 mg Екстракт от мицел на гъба Кордицепс ( Cordyceps sinensis )",
-		"priceLabel": "104.64 € (204.66 лв.)"
+		"priceLabel": "98.20 € (192.06 лв.)"
 	},
 	{
 		"id": "1819",
