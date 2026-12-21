@@ -18,17 +18,17 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-12-16T22:24:57.712Z";
-export const catalogCheckedAt = "2026-12-20";
+export const catalogUpdatedAt = "2026-12-21T22:06:55.843Z";
+export const catalogCheckedAt = "2026-12-21";
 
 export const products: Product[] = [
 	{
 		"id": "2433",
 		"name": "АЛОЕ АРБОРЕСЦЕНС подпомага стомашно-чревния баланс, 500 ml",
 		"category": "Билкови продукти",
-		"price": 62,
+		"price": 49.6,
 		"regularPrice": 62,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -37,15 +37,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2021/04/aloe-arborescens-il-pucino-500-ml.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/aloe-arborescens-il-pucino/",
 		"shortDescription": "500 ml",
-		"priceLabel": "31.70 € (62.00 лв.)"
+		"priceLabel": "31.70 € (62.00 лв.) Original price was: 31.70€ (62.00 лв.). 25.36 € (49.60 лв.) Текущата цена е: 25.36€ (49.60 лв.)."
 	},
 	{
 		"id": "1857",
 		"name": "АНТИСТРЕС подходящ при стрес и безпокойство, 100 ml",
 		"category": "Билкови продукти",
-		"price": 20.93,
+		"price": 14.65,
 		"regularPrice": 20.93,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -54,15 +54,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/dr-biomaster-antistress.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/dr-biomaster-antistress/",
 		"shortDescription": "100 ml Хранителна добавка. 35% vol.",
-		"priceLabel": "10.70 € (20.93 лв.)"
+		"priceLabel": "10.70 € (20.93 лв.) Original price was: 10.70€ (20.93 лв.). 7.49 € (14.65 лв.) Текущата цена е: 7.49€ (14.65 лв.)."
 	},
 	{
 		"id": "1853",
 		"name": "ДЕТОКС за прочистване от вредни агенти, 135 капс. / 406 mg",
 		"category": "Билкови продукти",
-		"price": 43.81,
+		"price": 35.05,
 		"regularPrice": 43.81,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -71,7 +71,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/dr-biomaster-detox-formula.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/dr-biomaster-detox-formula/",
 		"shortDescription": "135 капсули по 406 mg Смес от набор екстракти и гъби на прах",
-		"priceLabel": "22.40 € (43.81 лв.)"
+		"priceLabel": "22.40 € (43.81 лв.) Original price was: 22.40€ (43.81 лв.). 17.92 € (35.05 лв.) Текущата цена е: 17.92€ (35.05 лв.)."
 	},
 	{
 		"id": "1849",
@@ -94,9 +94,9 @@ export const products: Product[] = [
 		"id": "1845",
 		"name": "ЕСИАК при онкологични заболявания, 60 капс. / 500 mg",
 		"category": "Билкови продукти",
-		"price": 74.91,
+		"price": 59.93,
 		"regularPrice": 74.91,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -105,15 +105,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/essiac-kapsuli-1.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/essiac-kapsuli/",
 		"shortDescription": "60 капсули по 500 mg",
-		"priceLabel": "38.30 € (74.91 лв.)"
+		"priceLabel": "38.30 € (74.91 лв.) Original price was: 38.30€ (74.91 лв.). 30.64 € (59.93 лв.) Текущата цена е: 30.64€ (59.93 лв.)."
 	},
 	{
 		"id": "1843",
 		"name": "ЕСИАК ЧАЙ за подкрепа на имунната система, 42.5 g",
 		"category": "Билкови продукти",
-		"price": 64.93,
+		"price": 51.95,
 		"regularPrice": 64.93,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -122,15 +122,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/essiac-tea.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/essiac-prah/",
 		"shortDescription": "42.5 g",
-		"priceLabel": "33.20 € (64.93 лв.)"
+		"priceLabel": "33.20 € (64.93 лв.) Original price was: 33.20€ (64.93 лв.). 26.56 € (51.95 лв.) Текущата цена е: 26.56€ (51.95 лв.)."
 	},
 	{
 		"id": "1865",
 		"name": "КАРАМФИЛ за пречистване на организма, 100 капс. / 400 mg",
 		"category": "Билкови продукти",
-		"price": 25.03,
+		"price": 20.03,
 		"regularPrice": 25.03,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -139,15 +139,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/karamfil-kapsuli.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/karamfil-kapsuli/",
 		"shortDescription": "100 капсули по 400 mg 100% Карамфил ( Caryophyllus aromaticus ) на прах с желатинови капсули",
-		"priceLabel": "12.80 € (25.03 лв.)"
+		"priceLabel": "12.80 € (25.03 лв.) Original price was: 12.80€ (25.03 лв.). 10.24 € (20.03 лв.) Текущата цена е: 10.24€ (20.03 лв.)."
 	},
 	{
 		"id": "1847",
 		"name": "КУРКУМИН при възпалителни процеси, 60 капс. / 500 mg",
 		"category": "Билкови продукти",
-		"price": 55.15,
+		"price": 38.61,
 		"regularPrice": 55.15,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -156,15 +156,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/dr-biomaster-kurkumin-1.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/kurkumin/",
 		"shortDescription": "60 капсули пo 500 mg",
-		"priceLabel": "28.20 € (55.15 лв.)"
+		"priceLabel": "28.20 € (55.15 лв.) Original price was: 28.20€ (55.15 лв.). 19.74 € (38.61 лв.) Текущата цена е: 19.74€ (38.61 лв.)."
 	},
 	{
 		"id": "1851",
 		"name": "ПАУ ДАРКО при бактериални и вирусни инфекции, 230 капс. / 370 mg",
 		"category": "Билкови продукти",
-		"price": 49.87,
+		"price": 34.91,
 		"regularPrice": 49.87,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -173,15 +173,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/pau-darko.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/pau-darko/",
 		"shortDescription": "230 капсули по 370 mg Екстракт от кора от Мравчено дърво 8:1 Подпомага имунната система и защитата на организма срещу вредни агенти",
-		"priceLabel": "25.50 € (49.87 лв.)"
+		"priceLabel": "25.50 € (49.87 лв.) Original price was: 25.50€ (49.87 лв.). 17.85 € (34.91 лв.) Текущата цена е: 17.85€ (34.91 лв.)."
 	},
 	{
 		"id": "1841",
 		"name": "СУПЕР ФОРМУЛА за сърце и кръвоносни съдове, 500 ml",
 		"category": "Билкови продукти",
-		"price": 37.94,
+		"price": 30.35,
 		"regularPrice": 37.94,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -190,15 +190,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/super-formula-za-surce-i-kravonosni-sadove.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/super-formula-za-surce-kruvonosni-sudove/",
 		"shortDescription": "Превъзходен натурален продукт, подпомагащ сърцето и кръвоносните съдове! Съдържа 22 билки в отлична комбинация!",
-		"priceLabel": "19.40 € (37.94 лв.)"
+		"priceLabel": "19.40 € (37.94 лв.) Original price was: 19.40€ (37.94 лв.). 15.52 € (30.35 лв.) Текущата цена е: 15.52€ (30.35 лв.)."
 	},
 	{
 		"id": "1863",
 		"name": "ТИНКТУРА ОТ ОРЕХ срещу патогенни агенти, 100 ml",
 		"category": "Билкови продукти",
-		"price": 27.97,
+		"price": 19.58,
 		"regularPrice": 27.97,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -207,7 +207,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/tinktura-oreh.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/tinktura-oreh/",
 		"shortDescription": "100 ml 100% тинктура от обвивките (мезокарп) на орех ( Juglans regia ), супер силна",
-		"priceLabel": "14.30 € (27.97 лв.)"
+		"priceLabel": "14.30 € (27.97 лв.) Original price was: 14.30€ (27.97 лв.). 10.01 € (19.58 лв.) Текущата цена е: 10.01€ (19.58 лв.)."
 	},
 	{
 		"id": "8077",
@@ -236,9 +236,9 @@ export const products: Product[] = [
 		"id": "3252",
 		"name": "CBD крем Alchemic Extracts, 800 mg CBD, 60 ml",
 		"category": "Други масла",
-		"price": 85.08,
+		"price": 68.06,
 		"regularPrice": 85.08,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -247,7 +247,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2021/12/alhimichen-krem-s-konop-800-cbd.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cbd-krem-alchemic-extracts-800-mg/",
 		"shortDescription": "",
-		"priceLabel": "43.50 € (85.08 лв.)"
+		"priceLabel": "43.50 € (85.08 лв.) Original price was: 43.50€ (85.08 лв.). 34.80 € (68.06 лв.) Текущата цена е: 34.80€ (68.06 лв.)."
 	},
 	{
 		"id": "3276",
@@ -270,9 +270,9 @@ export const products: Product[] = [
 		"id": "3058",
 		"name": "CBD Масло CANNABIMAX EXTRA STRONG – 30% CBD, 10 ml",
 		"category": "Други масла",
-		"price": 265.01,
+		"price": 185.51,
 		"regularPrice": 265.01,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -281,15 +281,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2021/11/Strong1.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cbd-maslo-cannabimax-extra-strong-30-cbd/",
 		"shortDescription": "",
-		"priceLabel": "135.50 € (265.01 лв.)"
+		"priceLabel": "135.50 € (265.01 лв.) Original price was: 135.50€ (265.01 лв.). 94.85 € (185.51 лв.) Текущата цена е: 94.85€ (185.51 лв.)."
 	},
 	{
 		"id": "3055",
 		"name": "CBD Масло CANNABIMAX MEDIUM – 10% CBD, 10 ml",
 		"category": "Други масла",
-		"price": 95.05,
+		"price": 76.04,
 		"regularPrice": 95.05,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -298,15 +298,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2021/11/Medium1.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cbd-maslo-cannabimax-medium-10-cbd/",
 		"shortDescription": "",
-		"priceLabel": "48.60 € (95.05 лв.)"
+		"priceLabel": "48.60 € (95.05 лв.) Original price was: 48.60€ (95.05 лв.). 38.88 € (76.04 лв.) Текущата цена е: 38.88€ (76.04 лв.)."
 	},
 	{
 		"id": "3053",
 		"name": "CBD Масло CANNABIMAX SOFT – 5% CBD, 10 ml",
 		"category": "Други масла",
-		"price": 55.15,
+		"price": 44.12,
 		"regularPrice": 55.15,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -315,7 +315,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2021/11/Soft-1.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cbd-maslo-cannabimax-soft-5-cbd/",
 		"shortDescription": "",
-		"priceLabel": "28.20 € (55.15 лв.)"
+		"priceLabel": "28.20 € (55.15 лв.) Original price was: 28.20€ (55.15 лв.). 22.56 € (44.12 лв.) Текущата цена е: 22.56€ (44.12 лв.)."
 	},
 	{
 		"id": "3174",
@@ -695,9 +695,9 @@ export const products: Product[] = [
 		"id": "30359",
 		"name": "ИмуноМастър Кидс – сироп за имунитет за деца с бета глюкан Wellmune® и постбиотик, 150 ml",
 		"category": "За деца",
-		"price": 31.16,
+		"price": 24.92,
 		"regularPrice": 31.16,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -706,7 +706,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2026/08/immunomaster-kids-sirop-drbiomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/imunomaster-kids-sirop-za-imunitet-za-deca/",
 		"shortDescription": "Първият сироп в България, който комбинира клинично проучен бета глюкан Wellmune ® и постбиотик 37Labtico ® HP с черен бъз, витамин C от ацерола, витамин D3 и цинк. За деца от 2 години. Без захар, изкуствени подсладители и оцветители. Естествен вкус на портокал. 150 ml = 15–30 дни.",
-		"priceLabel": "15.93 € (31.16 лв.)"
+		"priceLabel": "15.93 € (31.16 лв.) Original price was: 15.93€ (31.16 лв.). 12.74 € (24.92 лв.) Текущата цена е: 12.74€ (24.92 лв.)."
 	},
 	{
 		"id": "27337",
@@ -729,9 +729,9 @@ export const products: Product[] = [
 		"id": "1898",
 		"name": "Лечебната сила на гъбите – проф. Ян И. Лелей",
 		"category": "Книги",
-		"price": 19.95,
+		"price": 13.96,
 		"regularPrice": 19.95,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -740,15 +740,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/lechebnata-sila-na-gubite.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/lechebnata-sila-na-gubite/",
 		"shortDescription": "Автор: проф. Ян Лелей Издател: Доктор Биомастер",
-		"priceLabel": "10.20 € (19.95 лв.)"
+		"priceLabel": "10.20 € (19.95 лв.) Original price was: 10.20€ (19.95 лв.). 7.14 € (13.96 лв.) Текущата цена е: 7.14€ (13.96 лв.)."
 	},
 	{
 		"id": "1900",
 		"name": "Лечебни гъби против рак и други заболявания",
 		"category": "Книги",
-		"price": 7.04,
+		"price": 4.93,
 		"regularPrice": 7.04,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -757,7 +757,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/lechebni-gubi-rak-drugi-zabolqbaniq.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/lechebni-gubi-rak-drugi-zabolqbaniq/",
 		"shortDescription": "Автор: д-р Георги Георгиев Издател: Доктор Биомастер",
-		"priceLabel": "3.60 € (7.04 лв.)"
+		"priceLabel": "3.60 € (7.04 лв.) Original price was: 3.60€ (7.04 лв.). 2.52 € (4.93 лв.) Текущата цена е: 2.52€ (4.93 лв.)."
 	},
 	{
 		"id": "1908",
@@ -780,9 +780,9 @@ export const products: Product[] = [
 		"id": "1910",
 		"name": "Лечението на всички напреднали форми на рак – д-р Хулда Кларк",
 		"category": "Книги",
-		"price": 25.03,
+		"price": 17.52,
 		"regularPrice": 25.03,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -791,15 +791,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/lechenie-na-vsichki-naprednali-formi-na-rak.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/lechenie-na-vsichki-naprednali-formi-na-rak/",
 		"shortDescription": "Автор: д-р Хулда Кларк Издател: „Доктор Натура“",
-		"priceLabel": "12.80 € (25.03 лв.)"
+		"priceLabel": "12.80 € (25.03 лв.) Original price was: 12.80€ (25.03 лв.). 8.96 € (17.52 лв.) Текущата цена е: 8.96€ (17.52 лв.)."
 	},
 	{
 		"id": "1904",
 		"name": "Мост на надеждата – Джеймс У. Димърс",
 		"category": "Книги",
-		"price": 8.02,
+		"price": 5.61,
 		"regularPrice": 8.02,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -808,15 +808,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/most-na-nadejdata.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/most-na-nadejdata/",
 		"shortDescription": "Автор: Джеймс У. Димърс Издател: „Доктор Натура“",
-		"priceLabel": "4.10 € (8.02 лв.)"
+		"priceLabel": "4.10 € (8.02 лв.) Original price was: 4.10€ (8.02 лв.). 2.87 € (5.61 лв.) Текущата цена е: 2.87€ (5.61 лв.)."
 	},
 	{
 		"id": "1914",
 		"name": "Предпазване от всички видове рак – д-р Хулда Кларк",
 		"category": "Книги",
-		"price": 25.03,
+		"price": 17.52,
 		"regularPrice": 25.03,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -825,15 +825,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/predpazvane-ot-vsichki-vidove-rak.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/predpazvane-ot-vsichki-vidove-rak/",
 		"shortDescription": "Автор: д-р Хулда Кларк Издател: „Доктор Биомастер“",
-		"priceLabel": "12.80 € (25.03 лв.)"
+		"priceLabel": "12.80 € (25.03 лв.) Original price was: 12.80€ (25.03 лв.). 8.96 € (17.52 лв.) Текущата цена е: 8.96€ (17.52 лв.)."
 	},
 	{
 		"id": "2169",
 		"name": "Рак и други тежки заболявания при домашните любимци",
 		"category": "Книги",
-		"price": 9.78,
+		"price": 6.85,
 		"regularPrice": 9.78,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -842,15 +842,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2020/07/book-cancer-pets.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/rak-drugi-zabolqvaniq-domashni-liubimci/",
 		"shortDescription": "Автор: Борислав Пеев Издател: „ДОКТОР БИОМАСТЕР“",
-		"priceLabel": "5.00 € (9.78 лв.)"
+		"priceLabel": "5.00 € (9.78 лв.) Original price was: 5.00€ (9.78 лв.). 3.50 € (6.85 лв.) Текущата цена е: 3.50€ (6.85 лв.)."
 	},
 	{
 		"id": "1902",
 		"name": "Ракът може да бъде излекуван – Отец Романо Заго",
 		"category": "Книги",
-		"price": 7.04,
+		"price": 4.93,
 		"regularPrice": 7.04,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -859,15 +859,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/rak-moje-da-bade-izlekuvan.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/rak-moje-da-bade-izlekuvan/",
 		"shortDescription": "Автор: Отец Романо Заго, O.F.M. (от Ордена на францисканските монаси) Издател: Доктор Биомастер",
-		"priceLabel": "3.60 € (7.04 лв.)"
+		"priceLabel": "3.60 € (7.04 лв.) Original price was: 3.60€ (7.04 лв.). 2.52 € (4.93 лв.) Текущата цена е: 2.52€ (4.93 лв.)."
 	},
 	{
 		"id": "1906",
 		"name": "Сензационната антиракова диета на д-р Вулф Ласкин",
 		"category": "Книги",
-		"price": 8.02,
+		"price": 5.61,
 		"regularPrice": 8.02,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -876,7 +876,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/10/senzacionnata-antirakova-dieta-vulf-laskin.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/senzacionnata-antirakova-dieta-vulf-laskin/",
 		"shortDescription": "Автор: д-р Николай Колев Издател: „Доктор Натура“",
-		"priceLabel": "4.10 € (8.02 лв.)"
+		"priceLabel": "4.10 € (8.02 лв.) Original price was: 4.10€ (8.02 лв.). 2.87 € (5.61 лв.) Текущата цена е: 2.87€ (5.61 лв.)."
 	},
 	{
 		"id": "2214",
@@ -1035,9 +1035,9 @@ export const products: Product[] = [
 		"id": "1779",
 		"name": "АГАРИКУС лекарствена гъба, Dr. Biomaster, 60 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 51.16,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1046,15 +1046,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/agaricus-blazei-extract-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/agarikus-blazei-extract-dr-biomaster/",
 		"shortDescription": "60 капсули по 300 mg Екстракт от плодно тяло на гъба Агарикус Блазеи (Agaricus blazei Murrill)",
-		"priceLabel": "32.70 € (63.96 лв.)"
+		"priceLabel": "32.70 € (63.96 лв.) Original price was: 32.70€ (63.96 лв.). 26.16 € (51.16 лв.) Текущата цена е: 26.16€ (51.16 лв.)."
 	},
 	{
 		"id": "1781",
 		"name": "АГАРИКУС прахообразна формула от плодно тяло – 100 g",
 		"category": "Лекарствени гъби",
-		"price": 37.94,
+		"price": 34.15,
 		"regularPrice": 37.94,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1063,7 +1063,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/agaricus-prah-dr-biomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/agaricus-blazei-prah-dr-biomaster/",
 		"shortDescription": "100 g Прах от плодно тяло на гъба Агарикус Блазеи (Agaricus blazei Murrill)",
-		"priceLabel": "19.40 € (37.94 лв.)"
+		"priceLabel": "19.40 € (37.94 лв.) Original price was: 19.40€ (37.94 лв.). 17.46 € (34.15 лв.) Текущата цена е: 17.46€ (34.15 лв.)."
 	},
 	{
 		"id": "1817",
@@ -1103,9 +1103,9 @@ export const products: Product[] = [
 		"id": "1801",
 		"name": "БИО АУРИКУЛАРИЯ лекарствена гъба, Hawlik, 60 капс. / 380 mg",
 		"category": "Лекарствени гъби",
-		"price": 68.06,
+		"price": 61.26,
 		"regularPrice": 68.06,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1114,7 +1114,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/auricularia-extract-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/bio-auricularia-extract-hawlik/",
 		"shortDescription": "60 капсули по 380 mg Екстракт от плодно тяло на гъба Аурикулария ( Auricularia polytricha )",
-		"priceLabel": "34.80 € (68.06 лв.)"
+		"priceLabel": "34.80 € (68.06 лв.) Original price was: 34.80€ (68.06 лв.). 31.32 € (61.26 лв.) Текущата цена е: 31.32€ (61.26 лв.)."
 	},
 	{
 		"id": "14987",
@@ -1137,9 +1137,9 @@ export const products: Product[] = [
 		"id": "1825",
 		"name": "БИО ГЪБИ ШИЙТАКЕ, Hawlik, 60 капс. / 380 mg",
 		"category": "Лекарствени гъби",
-		"price": 68.06,
+		"price": 61.26,
 		"regularPrice": 68.06,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1148,7 +1148,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/bio-shiitake-extract-hawlik.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/shiitake-extract-hawlik/",
 		"shortDescription": "60 капсули по 380 mg Екстракт от плодното тяло на гъби Шийтаке ( Lentinula Edodes )",
-		"priceLabel": "34.80 € (68.06 лв.)"
+		"priceLabel": "34.80 € (68.06 лв.) Original price was: 34.80€ (68.06 лв.). 31.32 € (61.26 лв.) Текущата цена е: 31.32€ (61.26 лв.)."
 	},
 	{
 		"id": "1811",
@@ -1222,9 +1222,9 @@ export const products: Product[] = [
 		"id": "1821",
 		"name": "БИО МАЙТАКЕ гъба на капсули, Hawlik, 60 капс. / 380 mg",
 		"category": "Лекарствени гъби",
-		"price": 68.06,
+		"price": 61.26,
 		"regularPrice": 68.06,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1233,7 +1233,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/bio-maitake-extract-hawlik.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/bio-meitake-extract-hawlik/",
 		"shortDescription": "60 капсули по 380 mg Екстракт от плодно тяло на гъба Майтаке ( Grifola Frondosa )",
-		"priceLabel": "34.80 € (68.06 лв.)"
+		"priceLabel": "34.80 € (68.06 лв.) Original price was: 34.80€ (68.06 лв.). 31.32 € (61.26 лв.) Текущата цена е: 31.32€ (61.26 лв.)."
 	},
 	{
 		"id": "14978",
@@ -1256,9 +1256,9 @@ export const products: Product[] = [
 		"id": "1805",
 		"name": "БИО ПОЛИПОРУС лекарствена гъба, Hawlik, 60 капс. / 380 mg",
 		"category": "Лекарствени гъби",
-		"price": 68.06,
+		"price": 61.26,
 		"regularPrice": 68.06,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1267,7 +1267,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/polyporus-hawlik-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/polyporus-extract-hawlik/",
 		"shortDescription": "60 капсули по 380 mg Екстракт от плодно тяло на гъба Полипорус ( Polyporus umbellatus )",
-		"priceLabel": "34.80 € (68.06 лв.)"
+		"priceLabel": "34.80 € (68.06 лв.) Original price was: 34.80€ (68.06 лв.). 31.32 € (61.26 лв.) Текущата цена е: 31.32€ (61.26 лв.)."
 	},
 	{
 		"id": "1823",
@@ -1307,9 +1307,9 @@ export const products: Product[] = [
 		"id": "1789",
 		"name": "БИО ХЕРИЦИУМ лекарствена гъба, Hawlik, 60 капс. / 380 mg",
 		"category": "Лекарствени гъби",
-		"price": 68.06,
+		"price": 61.26,
 		"regularPrice": 68.06,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1318,15 +1318,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/hericium-extract-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/bio-hericium-extract-hawlik/",
 		"shortDescription": "60 капсули по 380 mg Екстракт от плодно тяло на гъба Херициум ( Hericium erinaceus )",
-		"priceLabel": "34.80 € (68.06 лв.)"
+		"priceLabel": "34.80 € (68.06 лв.) Original price was: 34.80€ (68.06 лв.). 31.32 € (61.26 лв.) Текущата цена е: 31.32€ (61.26 лв.)."
 	},
 	{
 		"id": "1783",
 		"name": "ГЪБА РЕЙШИ екстракт 30% полизахариди, 60 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 44.77,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1335,7 +1335,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/reishi-extract-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/reishi-extract-dr-biomaster/",
 		"shortDescription": "ГЪБА РЕЙШИ екстракт 30% е хранителна добавка от сух екстракт на плодното тяло на гъбата Рейши ( Ganoderma lucidum ), стандартизиран на 30% гъбени полизахариди — приблизително 88 mg полизахариди във всяка капсула . Пазарният стандарт при повечето рейши екстракти е 10% и обикновено те не са произведени от плодно тяло, какъвто е този продукт, а от гъбен мицел – значително по-евтина суровина за производство. Всяка партида суровина за този продукт се анализира от германската лаборатория AGROLAB . 60 капсули по 300 mg • за 10–30 дни прием Екстракт от плодно тяло , не от мицел и не гъбен прах Съотношение на екстракция ≈ 30:1 Без глутен, без ГМО, веган капсула от растителна целулоза Регистриран в Националния регистър на храните: № Т221115906",
-		"priceLabel": "32.70 € (63.96 лв.)"
+		"priceLabel": "32.70 € (63.96 лв.) Original price was: 32.70€ (63.96 лв.). 22.89 € (44.77 лв.) Текущата цена е: 22.89€ (44.77 лв.)."
 	},
 	{
 		"id": "2362",
@@ -1358,9 +1358,9 @@ export const products: Product[] = [
 		"id": "1739",
 		"name": "ДИАФУНГИ при висока кръвна захар и диабет, 90 капс. / 330 mg",
 		"category": "Лекарствени гъби",
-		"price": 27.97,
+		"price": 22.37,
 		"regularPrice": 27.97,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1369,15 +1369,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/diafungi-new.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/diafungi/",
 		"shortDescription": "90 капсули по 330 mg Смес от прахове от плодно тяло на 3 лекарствени гъби: Майтаке ( Grifola frondosa ), Шийтаке ( Lentinula edodes ) и Копринус ( Coprinus comatus ).",
-		"priceLabel": "14.30 € (27.97 лв.)"
+		"priceLabel": "14.30 € (27.97 лв.) Original price was: 14.30€ (27.97 лв.). 11.44 € (22.37 лв.) Текущата цена е: 11.44€ (22.37 лв.)."
 	},
 	{
 		"id": "259",
 		"name": "ИМЮН МОДУЛАТОР за модулиране на имунната система, 90 капс. / 510 mg",
 		"category": "Лекарствени гъби",
-		"price": 109.92,
+		"price": 87.93,
 		"regularPrice": 109.92,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1386,7 +1386,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2016/08/immune-modulator-drbiomaster-90-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/imun-modulator-90-caps/",
 		"shortDescription": "ИМЮН МОДУЛАТОР представлява смес от 6 лекарствени гъби и е отлично средство за подобряване функциите на имунната система.",
-		"priceLabel": "56.20 € (109.92 лв.)"
+		"priceLabel": "56.20 € (109.92 лв.) Original price was: 56.20€ (109.92 лв.). 44.96 € (87.93 лв.) Текущата цена е: 44.96€ (87.93 лв.)."
 	},
 	{
 		"id": "1732",
@@ -1409,9 +1409,9 @@ export const products: Product[] = [
 		"id": "1737",
 		"name": "ИМЮНИТИ 365 за силен имунитет, 120 капс. / 520 mg",
 		"category": "Лекарствени гъби",
-		"price": 41.07,
+		"price": 32.86,
 		"regularPrice": 41.07,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1420,15 +1420,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/imunitet-365.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/imunitet-365/",
 		"shortDescription": "120 капсули по 520 mg Смес от 5 лекарствени гъби: Агарикус прах, Рейши прах, Майтаке прах, Шийтаке прах и Кордицепс екстракт.",
-		"priceLabel": "21.00 € (41.07 лв.)"
+		"priceLabel": "21.00 € (41.07 лв.) Original price was: 21.00€ (41.07 лв.). 16.80 € (32.86 лв.) Текущата цена е: 16.80€ (32.86 лв.)."
 	},
 	{
 		"id": "1787",
 		"name": "Кордицепс екстракт 30% полизахариди, 60 капсули × 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 44.77,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1437,7 +1437,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/cordyceps-extract-60-caps-1.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cordyceps-extract-dr-biomaster/",
 		"shortDescription": "Екстракт от Cordyceps sinensis | 30% Полизахариди | Анализен сертификат от AGROLAB – Германия | Опаковка: 60 капсули по 300 мг | Оценка: ⭐⭐⭐⭐⭐ 4.97 / 5",
-		"priceLabel": "32.70 € (63.96 лв.)"
+		"priceLabel": "32.70 € (63.96 лв.) Original price was: 32.70€ (63.96 лв.). 22.89 € (44.77 лв.) Текущата цена е: 22.89€ (44.77 лв.)."
 	},
 	{
 		"id": "2156",
@@ -1460,9 +1460,9 @@ export const products: Product[] = [
 		"id": "1819",
 		"name": "Кордицепс Hawlik екстракт 30%, 60 капс. × 380 mg",
 		"category": "Лекарствени гъби",
-		"price": 68.06,
+		"price": 61.26,
 		"regularPrice": 68.06,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1471,7 +1471,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/cordyceps-extract-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/cordyceps-extract-hawlik/",
 		"shortDescription": "60 капсули по 380 mg Екстракт от мицел на гъба Кордицепс ( Cordyceps Sinensis )",
-		"priceLabel": "34.80 € (68.06 лв.)"
+		"priceLabel": "34.80 € (68.06 лв.) Original price was: 34.80€ (68.06 лв.). 31.32 € (61.26 лв.) Текущата цена е: 31.32€ (61.26 лв.)."
 	},
 	{
 		"id": "2159",
@@ -1494,9 +1494,9 @@ export const products: Product[] = [
 		"id": "1775",
 		"name": "МАЙТАКЕ лекарствена гъба, Dr. Biomaster, 60 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 51.16,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1505,15 +1505,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/maitake-extract-2.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/meitake-extract-dr-biomaster/",
 		"shortDescription": "60 капсули по 300 mg Екстракт от плодно тяло на гъба Майтаке (Grifola frondosa)",
-		"priceLabel": "32.70 € (63.96 лв.)"
+		"priceLabel": "32.70 € (63.96 лв.) Original price was: 32.70€ (63.96 лв.). 26.16 € (51.16 лв.) Текущата цена е: 26.16€ (51.16 лв.)."
 	},
 	{
 		"id": "1777",
 		"name": "МАЙТАКЕ прахообразна формула от плодно тяло – 100 g",
 		"category": "Лекарствени гъби",
-		"price": 37.94,
+		"price": 34.15,
 		"regularPrice": 37.94,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1522,7 +1522,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/meitake-prah-dr-biomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/maitake-prah-dr-biomaster/",
 		"shortDescription": "100 g Прах от плодно тяло на гъба Майтаке (Grifola frondosa)",
-		"priceLabel": "19.40 € (37.94 лв.)"
+		"priceLabel": "19.40 € (37.94 лв.) Original price was: 19.40€ (37.94 лв.). 17.46 € (34.15 лв.) Текущата цена е: 17.46€ (34.15 лв.)."
 	},
 	{
 		"id": "4155",
@@ -1545,9 +1545,9 @@ export const products: Product[] = [
 		"id": "1735",
 		"name": "НАЙ-ДОБРАТА СМЕС ОТ ГЪБЕНИ ПРАХОВЕ с 9 витални гъби, 100 g",
 		"category": "Лекарствени гъби",
-		"price": 41.07,
+		"price": 28.75,
 		"regularPrice": 41.07,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1556,15 +1556,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/nai-dobrata-smes-gubeni-prahove.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/nai-dobrata-smes-gubeni-prahove/",
 		"shortDescription": "100 g Смес от гъбените прахове от плодното тяло на 9 лекарствени гъби",
-		"priceLabel": "21.00 € (41.07 лв.)"
+		"priceLabel": "21.00 € (41.07 лв.) Original price was: 21.00€ (41.07 лв.). 14.70 € (28.75 лв.) Текущата цена е: 14.70€ (28.75 лв.)."
 	},
 	{
 		"id": "1785",
 		"name": "РЕЙШИ прах от плодно тяло (ганодерма прах), 100 g",
 		"category": "Лекарствени гъби",
-		"price": 37.94,
+		"price": 34.15,
 		"regularPrice": 37.94,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1573,7 +1573,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/reishi-prah-dr-biomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/reishi-prah-dr-biomaster/",
 		"shortDescription": "РЕЙШИ прах е смляно изсушено плодно тяло на гъбата Рейши ( Ganoderma lucidum ), позната още като ганодерма . Това е гъбата в целия ѝ вид – изсушена и смляна на прах. Прахът е шел-броукън : твърдата хитинова обвивка на гъбните клетки е механично разчупена, за да бъде съдържанието им усвоимо. Шел-броукън — разбита клетъчна стена за по-добра усвояемост 100% прах от плодно тяло, без пълнители и без добавки Без глутен, без ГМО, подходящ за вегани Контрол на всяка партида от AGROLAB, Германия Продукт, регистриран в Националния регистър на храните: № T221100497 / 09.02.2012 г.",
-		"priceLabel": "19.40 € (37.94 лв.)"
+		"priceLabel": "19.40 € (37.94 лв.) Original price was: 19.40€ (37.94 лв.). 17.46 € (34.15 лв.) Текущата цена е: 17.46€ (34.15 лв.)."
 	},
 	{
 		"id": "2167",
@@ -1596,9 +1596,9 @@ export const products: Product[] = [
 		"id": "2165",
 		"name": "ХЕРИЦИУМ лекарствена гъба, Dr. Biomaster, 60 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 51.16,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1607,7 +1607,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2020/07/hericium-extract-60-caps.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/hericium-extract-dr-biomaster/",
 		"shortDescription": "60 капсули по 300 mg Екстракт от плодно тяло на гъба Херициум ( Hericium Erinaceus )",
-		"priceLabel": "32.70 € (63.96 лв.)"
+		"priceLabel": "32.70 € (63.96 лв.) Original price was: 32.70€ (63.96 лв.). 26.16 € (51.16 лв.) Текущата цена е: 26.16€ (51.16 лв.)."
 	},
 	{
 		"id": "2442",
@@ -1630,9 +1630,9 @@ export const products: Product[] = [
 		"id": "1771",
 		"name": "ШИЙТАКЕ лекарствена гъба, Dr. Biomaster, 60 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 44.77,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1641,15 +1641,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/shiitake-extract-1-2.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/shiitake-extract-dr-biomaster/",
 		"shortDescription": "60 капсули по 300 mg Екстракт от плодно тяло на гъба Шиитаке (Lentinula edodes)",
-		"priceLabel": "32.70 € (63.96 лв.)"
+		"priceLabel": "32.70 € (63.96 лв.) Original price was: 32.70€ (63.96 лв.). 22.89 € (44.77 лв.) Текущата цена е: 22.89€ (44.77 лв.)."
 	},
 	{
 		"id": "1773",
 		"name": "ШИЙТАКЕ прахообразна формула от плодно тяло – 100 g",
 		"category": "Лекарствени гъби",
-		"price": 37.94,
+		"price": 34.15,
 		"regularPrice": 37.94,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1658,15 +1658,15 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/shiitake-prah-drbiomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/shiitake-prah-dr-biomaster/",
 		"shortDescription": "100 g Прах от плодно тяло на гъба Шийтаке (Lentinula edodes)",
-		"priceLabel": "19.40 € (37.94 лв.)"
+		"priceLabel": "19.40 € (37.94 лв.) Original price was: 19.40€ (37.94 лв.). 17.46 € (34.15 лв.) Текущата цена е: 17.46€ (34.15 лв.)."
 	},
 	{
 		"id": "1769",
 		"name": "ЯМАКИРО+ за отслабване и по-добър метаболизъм 180 капс. / 300 mg",
 		"category": "Лекарствени гъби",
-		"price": 62,
+		"price": 49.6,
 		"regularPrice": 62,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1675,7 +1675,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2019/09/jamakiro-plus.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/jamakiro/",
 		"shortDescription": "180 капсули по 300 mg Смес от прахове от плодно тяло на 4 лекарствени гъби",
-		"priceLabel": "31.70 € (62.00 лв.)"
+		"priceLabel": "31.70 € (62.00 лв.) Original price was: 31.70€ (62.00 лв.). 25.36 € (49.60 лв.) Текущата цена е: 25.36€ (49.60 лв.)."
 	},
 	{
 		"id": "24892",
