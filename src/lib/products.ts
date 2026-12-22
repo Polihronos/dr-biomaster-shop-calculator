@@ -18,8 +18,8 @@ export type Product = {
 	priceLabel: string;
 };
 
-export const catalogUpdatedAt = "2026-12-21T22:06:55.843Z";
-export const catalogCheckedAt = "2026-12-21";
+export const catalogUpdatedAt = "2026-12-22T22:40:19.875Z";
+export const catalogCheckedAt = "2026-12-22";
 
 export const products: Product[] = [
 	{
@@ -1528,9 +1528,9 @@ export const products: Product[] = [
 		"id": "4155",
 		"name": "МЕШИМА лекарствена гъба, Dr. Biomaster, 60 капс. / 270 mg",
 		"category": "Лекарствени гъби",
-		"price": 63.96,
+		"price": 51.16,
 		"regularPrice": 63.96,
-		"onSale": false,
+		"onSale": true,
 		"promotion": null,
 		"promotionEvidence": [],
 		"promotionWarnings": [],
@@ -1539,7 +1539,7 @@ export const products: Product[] = [
 		"imageLarge": "https://drbiomaster.com/wp-content/uploads/2022/03/meshima-dr-biomaster.jpg",
 		"sourceUrl": "https://drbiomaster.com/produkti/meshima-extract-dr-biomaster/",
 		"shortDescription": "60 капсули по 270 mg Екстракт от плодното тяло на гъба Мешима (Phellinus linteus)",
-		"priceLabel": "32.70 € &ndash; 104.64 € Price range: 32.70€ through 104.64€ (63.96 – 204.66 лв.)"
+		"priceLabel": "26.16 € &ndash; 104.64 € Price range: 26.16€ through 104.64€ (51.16 – 204.66 лв.)"
 	},
 	{
 		"id": "1735",
